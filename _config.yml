@@ -166,6 +166,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - preview/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
