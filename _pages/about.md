@@ -20,9 +20,9 @@ latest_posts:
   enabled: false
 ---
 
-I'm Tanner. I'm currently working on my own venture.[^venture]
+Hi! I'm Tanner.
 
-My background and interests are in logic, functional programming, category theory, and software verification. I've previously worked with Logical Intelligence, Amazon's Automated Reasoning Group, and Harmonic.
+My background and interests are in logic, functional programming, category theory, and software verification. I've previously worked with Logical Intelligence, Amazon's Automated Reasoning Group, and Harmonic. I'm currently working on my own venture.[^venture]
 
 I work primarily in [Lean](https://lean-lang.org/). I've contributed to [Mathlib](https://lean-lang.org/use-cases/mathlib/) and [CSLib](https://github.com/leanprover/cslib), and I'm a coauthor of [Algolean](https://github.com/Shreyas4991/Algolean).
 
